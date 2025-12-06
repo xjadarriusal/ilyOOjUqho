@@ -1,0 +1,14 @@
+import random
+
+numbers = []
+
+for i in range(10):
+    numbers.append(random.randint(1, 100))
+
+numbers.sort()
+
+for num in numbers:
+    if num % 2 == 0:
+        print(f"{num} is even")
+    else:
+        print(f"{num} is odd")
